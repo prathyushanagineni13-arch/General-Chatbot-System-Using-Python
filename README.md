@@ -1,14 +1,13 @@
 
-# General Chatbot System Using Python
+
+# Personal Assistant Chatbot Using Python
 
 ## Project Description
-This project is a General Chatbot System developed using Python. It works as a personal assistant and helps users with different daily activities through an interactive interface.
+This project is a Personal Assistant Chatbot developed using Python and Streamlit. It helps users with daily activities through an interactive interface.
 
 ## Technologies Used
 - Python
 - Streamlit
-- Django
-- Google Generative AI
 
 ## Features
 1. Book Train, Flight and Metro Tickets
@@ -20,7 +19,7 @@ This project is a General Chatbot System developed using Python. It works as a p
 7. Exit Option
 
 ## Installation
-Install the required libraries:
+Install the required library:
 
 ```bash
 pip install -r requirements.txt
@@ -34,4 +33,3 @@ streamlit run app.py
 
 ## Project Type
 Team Project
-
