@@ -1,4 +1,3 @@
-import json
-import logging
-from django.http import JsonResponse
-from django.shortcuts import render
+from .chatbot import chat
+
+# Chatbot view imported from chatbot.py
